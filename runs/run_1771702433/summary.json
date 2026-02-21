@@ -1,0 +1,10 @@
+{
+  "run_id": "run_1771702433",
+  "dataset_path": "data/golden/cases.jsonl",
+  "n": 10,
+  "syntax_pass_rate": 1.0,
+  "avg_latency_ms": 0.9988546371459961,
+  "avg_rule_hits": 0.0,
+  "accuracy_exact_norm_coverage": 7,
+  "accuracy_exact_norm_rate": 0.8571428571428571
+}

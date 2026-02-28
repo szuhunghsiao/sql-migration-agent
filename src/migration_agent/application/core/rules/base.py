@@ -1,3 +1,8 @@
+"""
+Define rewrite rule's external tool
+- RewriteRule.apply(sql, ctx) -> Ruleresult
+- Recall if applied + new SQL + rule_name
+"""
 from __future__ import annotations
 
 from abc import ABC, abstractmethod

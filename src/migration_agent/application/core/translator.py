@@ -1,3 +1,10 @@
+"""
+Deterministic translation pipeline's orchestrator
+(not agent orchestrator, but core translation)
+Two part
+1. sqlglot transpile: baseline (cheap and stable)
+2. rules: then do deterministic patches (your control, explanable)
+"""
 from __future__ import annotations
 
 from dataclasses import dataclass

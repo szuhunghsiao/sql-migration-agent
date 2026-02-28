@@ -1,3 +1,8 @@
+"""
+Provide minimum SQL tool
+- parse_sql(dialect, sql): parseable?
+- normalize_sql(sql): weaken normalize for exact match
+"""
 from __future__ import annotations
 
 import re

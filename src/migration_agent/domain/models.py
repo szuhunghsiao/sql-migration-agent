@@ -1,3 +1,11 @@
+"""
+Define the core schema
+- QueryCase: testing samples
+- MigrationResult: throughput (SQL + rule hits + assumptions)
+- ValidationResult: validator result
+- StepTrace: observable for each step
+- CaseRunRecord: eval runner input per_case.jsonl structor
+"""
 from __future__ import annotations
 
 from dataclasses import dataclass

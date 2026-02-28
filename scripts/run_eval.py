@@ -1,3 +1,10 @@
+"""
+Combine composition root
+- Pick what rules?
+- Build translator
+- Build orchestrator
+- Call eval runner
+"""
 from __future__ import annotations
 
 import typer
